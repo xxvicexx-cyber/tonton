@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.pages.tonton_dy7.twa",
+      "sha256_cert_fingerprints": [
+        "1F:83:8B:A3:33:81:32:D1:B1:5F:A5:8A:95:5D:A2:F7:BC:A9:93:4E:AD:86:EB:D2:08:19:F7:FC:B6:27:89:7D"
+      ]
+    }
+  }
+]

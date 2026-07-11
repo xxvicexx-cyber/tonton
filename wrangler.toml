@@ -1,0 +1,17 @@
+name = "tonton"
+compatibility_date = "2026-05-03"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "./dist"
+
+[vars]
+ANTHROPIC_MODEL = "claude-sonnet-4-6"
+ANTHROPIC_MODEL_PREMIUM = "claude-opus-4-8"
+RATE_LIMIT_ANALYZE_PER_DAY_FREE = "3"
+COACH_MAX_TURNS = "12"
+# --- アプリURL ---
+APP_URL = "https://tonton-dy7.pages.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tonton"
+database_id = "48bc3afd-d213-44e8-af5d-2baa321e5fbf"

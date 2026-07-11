@@ -1,0 +1,17 @@
+{
+  "name": "Tonton - 撮って相殺、食事×運動コーチ",
+  "short_name": "Tonton",
+  "description": "食事の写真を撮るだけでAIがカロリー・PFCを概算し、あなた専用の相殺運動を提案します。",
+  "start_url": "/",
+  "id": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF8F5",
+  "theme_color": "#E07A3F",
+  "lang": "ja",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

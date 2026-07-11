@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="食事の写真を撮るだけでAIがカロリー・PFCを概算し、あなた専用の相殺運動を提案します。" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://tonton-dy7.pages.dev/" />
+    <title>Tonton - 撮って相殺、食事×運動コーチ</title>
+
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#E07A3F" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tonton" />
+    <meta property="og:title" content="Tonton - 撮って相殺、食事×運動コーチ" />
+    <meta property="og:description" content="食事の写真を撮るだけでAIがカロリー・PFCを概算し、あなた専用の相殺運動を提案します。" />
+    <meta property="og:url" content="https://tonton-dy7.pages.dev/" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:image" content="https://tonton-dy7.pages.dev/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Tonton - 撮って、相殺。食事の写真からAIがカロリーを概算し運動を処方します。" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tonton - 撮って相殺、食事×運動コーチ" />
+    <meta name="twitter:description" content="食事の写真を撮るだけでAIがカロリー・PFCを概算し、あなた専用の相殺運動を提案します。" />
+    <meta name="twitter:image" content="https://tonton-dy7.pages.dev/og-image.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Tonton",
+        "alternateName": "トントン",
+        "url": "https://tonton-dy7.pages.dev/",
+        "description": "食事の写真を撮るだけでAIがカロリー・PFCを概算し、あなた専用の相殺運動を提案するアプリ。全部を運動で消す前提を押し付けず、今日の純余剰分だけを相殺します。",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "ja",
+        "image": "https://tonton-dy7.pages.dev/og-image.png",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY"
+        },
+        "featureList": [
+          "食事写真からのカロリー・PFC概算",
+          "純余剰のみを対象にした相殺運動の提案(Offset Engine)",
+          "食べる前モードでの事前確認",
+          "Claude対話コーチへの相談",
+          "運動の実施記録と週次レポート"
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Tontonは無料で使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、1日3回までの食事解析が無料で利用できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "撮影した食事の写真は保存されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "いいえ。写真は解析後すぐに破棄され、デフォルトでは保存されません。プライバシーに配慮した設計です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AIによるカロリー計算はどれくらい正確ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "画像からの推定のため誤差があります。断定はせず「780〜920kcal」のようなレンジで表示し、品目の追加・削除や量の補正をユーザーが行えます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "運動が苦手でも使えますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "体力レベル・1日に使える時間・避けたい運動(膝や腰への配慮など)を登録できるため、現実的に続けられるメニューのみが提案されます。フルマラソン分の運動のような非現実的な提案はしません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "食べた分をすべて運動で消費する必要がありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "いいえ。Tontonは基礎代謝と活動代謝を差し引いた「純余剰」分だけを相殺対象とし、全摂取カロリーを運動で消す考え方を推奨していません。"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <main>
+        <h1>Tonton(トントン) - 撮って相殺、食事×運動コーチ</h1>
+        <p>
+          食事の写真を1枚撮るだけで、AI(Claude Vision)が料理を推定してカロリー・PFC(たんぱく質/脂質/炭水化物)を概算し、
+          その場であなた専用の「相殺運動」を処方するWebアプリです。
+        </p>
+        <h2>Tontonの特徴</h2>
+        <ul>
+          <li>カロリー逆算(Offset Engine): 全部を運動で消す前提を押し付けず、今日の純余剰分だけを相殺する運動を提案します。</li>
+          <li>相談できるコーチ: 「ラーメン我慢したくない」「膝が悪いから走れない」といった相談にAIコーチが答えます。</li>
+          <li>続けられる処方だけ: 体力レベル・使える時間・避けたい運動を踏まえ、現実的なメニューのみを提案します。</li>
+          <li>食べる前モード: 食べる前に撮影し、食べた場合の影響を事前に確認できます。</li>
+        </ul>
+        <h2>安全設計</h2>
+        <p>
+          極端な食事制限や絶食は推奨しません。「食べた罪を運動で償う」といった罰する表現は使わず、
+          体重ではなく「バランスが取れた日」を大切にする設計です。写真は解析後すぐに破棄され、保存されません。
+        </p>
+        <p><a href="/manifest.json">PWAマニフェスト</a> / <a href="/llms.txt">llms.txt</a></p>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
